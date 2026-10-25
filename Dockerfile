@@ -5,8 +5,9 @@ FROM nginxinc/nginx-unprivileged:1.30-alpine-slim
 COPY nginx.conf /etc/nginx/conf.d/default.conf
 
 # Only the site goes into the image: no design/, no repo metadata.
-COPY index.html style.css /usr/share/nginx/html/
-COPY assets/ /usr/share/nginx/html/assets/
+COPY index.html robots.txt sitemap.xml /usr/share/nginx/html/
+COPY site/ /usr/share/nginx/html/site/
+COPY wiresage-brand/ /usr/share/nginx/html/wiresage-brand/
 
 EXPOSE 8080
 
