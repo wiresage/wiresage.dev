@@ -113,7 +113,7 @@
       "@type": "ItemList",
       "@id": "https://wiresage.dev/#projects",
       "name": "WireSage open-source projects",
-      "numberOfItems": 4,
+      "numberOfItems": 5,
       "itemListElement": [
         {
           "@type": "ListItem",
@@ -192,6 +192,26 @@
               "@id": "https://wiresage.dev/#org"
             }
           }
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "item": {
+            "@type": "SoftwareSourceCode",
+            "name": "sagebox",
+            "description": "Manage MikroTik RouterOS from your browser, with an AI assistant built in.",
+            "url": "https://github.com/wiresage/sagebox",
+            "codeRepository": "https://github.com/wiresage/sagebox",
+            "license": "https://opensource.org/licenses/MIT",
+            "keywords": [
+              "Web app",
+              "MikroTik RouterOS"
+            ],
+            "author": {
+              "@id": "https://wiresage.dev/#org"
+            },
+            "programmingLanguage": "Python"
+          }
         }
       ]
     }
@@ -207,11 +227,11 @@
 <h1>Open foundations for AI in networking and security.</h1>
 <p class="lead">WireSage is an open-source community building the shared foundations for AI in networking and security: MCP servers, agent skills, language tools and plugins that let AI agents work with real networks. It starts with MikroTik RouterOS and aims at any platform, in public, under the MIT license.</p>
 <div class="ctas"><a class="btn p" href="#projects">Browse the projects</a><a class="btn" href="https://github.com/wiresage" target="_blank" rel="noopener">github.com/wiresage ↗</a></div>
-<div class="strip"><span data-count>4 projects</span><span>MIT-licensed</span><span>Built in public</span></div>
+<div class="strip"><span data-count>5 projects</span><span>MIT-licensed</span><span>Built in public</span></div>
 </div></section>
 <section class="wrap" id="projects"><h2 class="sr">WireSage open-source projects</h2><div class="exp"><div class="xb"><div><span class="pr">$</span> ls wiresage/<em id="xc"></em></div><span class="hint"><kbd>↑</kbd><kbd>↓</kbd>browse</span></div>
 <div class="xm"><div class="xs"><ul id="xl" aria-label="Projects"></ul><a class="all" href="https://github.com/wiresage?tab=repositories" target="_blank" rel="noopener">All repositories on GitHub ↗</a></div><div class="xd" id="xd" aria-live="polite"></div></div>
-<noscript><ul class="nojs"><li><a href="https://github.com/wiresage/mikrotik-mcp">mikrotik-mcp</a> — Manage MikroTik RouterOS devices from any AI assistant.</li><li><a href="https://github.com/wiresage/routeros-lsp">routeros-lsp</a> — Syntax, scope and command checks for RouterOS .rsc scripts.</li><li><a href="https://github.com/wiresage/routeros-skills">routeros-skills</a> — 34 skills that teach AI agents how RouterOS works.</li><li><a href="https://github.com/wiresage/claude-plugins">claude-plugins</a> — Install WireSage projects into Claude Code with one command.</li></ul></noscript></div></section>
+<noscript><ul class="nojs"><li><a href="https://github.com/wiresage/mikrotik-mcp">mikrotik-mcp</a> — Manage MikroTik RouterOS devices from any AI assistant.</li><li><a href="https://github.com/wiresage/routeros-lsp">routeros-lsp</a> — Syntax, scope and command checks for RouterOS .rsc scripts.</li><li><a href="https://github.com/wiresage/routeros-skills">routeros-skills</a> — 34 skills that teach AI agents how RouterOS works.</li><li><a href="https://github.com/wiresage/claude-plugins">claude-plugins</a> — Install WireSage projects into Claude Code with one command.</li><li><a href="https://github.com/wiresage/sagebox">sagebox</a> — Manage MikroTik RouterOS from your browser, with an AI assistant built in.</li></ul></noscript></div></section>
 <section class="wrap about" id="about"><div><div class="kick">~/about</div><h2>What is WireSage?</h2><p>Network and security tools are documented in RFCs, vendor manuals and decades of CLI habit. Language models read all of it fluently, but reading is not operating, and neither is defending.</p><p>Our hypothesis is that the gap is an interface problem, not a model problem. Give models small, typed, well-described tools, and the knowledge to use them, and they become useful colleagues instead of risky ones. WireSage builds those pieces in public: servers that act, skills that teach, and language tools that check.</p><p>It starts with MikroTik RouterOS. The pattern is not vendor-specific, and neither is the goal: the same foundations for any network or security platform.</p><ul class="chk"><li>Typed tools, not raw shells</li><li>Read-only on request</li><li>Measured, not guessed</li><li>MIT-licensed, built in public</li></ul></div>
 <div class="topo"><div class="tb"><span><b>topology</b> · how the pieces fit</span><span>MikroTik first</span></div>
 <svg viewBox="0 0 500 360" role="img" aria-label="Topology: an AI agent talks to routeros-skills, mikrotik-mcp and routeros-lsp, which claude-plugins bundles for Claude Code. mikrotik-mcp reaches RouterOS devices over SSH. A dashed slot marks where new tools and vendors plug in.">

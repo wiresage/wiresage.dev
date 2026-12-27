@@ -31,5 +31,12 @@ feats:['The <code>mikrotik</code> plugin bundles <button data-go="routeros-skill
 qs:[
 {t:'Shell',l:['$ claude plugin marketplace add wiresage/claude-plugins','$ claude plugin install mikrotik@wiresage'],n:'claude plugin details mikrotik lists what the plugin added: the skills, the MCP server and the language server.'},
 {t:'In Claude Code',l:['/plugin marketplace add wiresage/claude-plugins','/plugin install mikrotik@wiresage'],n:'The marketplace is named wiresage, so a plugin installs as plugin@wiresage.'}],
-links:[['Issues','https://github.com/wiresage/claude-plugins/issues']]}
+links:[['Issues','https://github.com/wiresage/claude-plugins/issues']]},
+{id:'sagebox',cat:'Web app',tag:'Manage MikroTik RouterOS from your browser, with an AI assistant built in.',
+desc:'A self-hosted web app for the everyday work you would do in WinBox: connect to a router, look at it, change it. The assistant reads your routers, shows what you ask for on screen and proposes changes that wait for your approval.',
+lang:'Python · TypeScript',lic:'MIT',dist:'Docker',
+feats:['A change reaches a router only after you have seen the exact commands and approved them, inside RouterOS Safe Mode, with a history entry.','Ask to see something and it opens as a live table, form or chart in a dialog.','Several routers in one window. You bring the model: GitHub Copilot, or an API key for OpenAI, Anthropic or a compatible server.','Built on <button data-go="mikrotik-mcp">mikrotik-mcp</button>, <button data-go="routeros-skills">routeros-skills</button> and <button data-go="routeros-lsp">routeros-lsp</button>. Early software: try it on a lab router first.'],
+qs:[
+{t:'Docker',l:['# build from source and start on http://localhost:8765','$ git clone https://github.com/wiresage/sagebox.git && cd sagebox','$ docker build -t ghcr.io/wiresage/sagebox:latest .','$ mkdir -m 700 secrets','$ openssl rand -base64 32 > secrets/key && chmod 644 secrets/key','$ docker compose up -d'],n:'Sign in with the password admin, then change it: docker compose exec sagebox sagebox set-password.'}],
+links:[['Demo ↗','https://github.com/wiresage/sagebox#demo'],['Issues','https://github.com/wiresage/sagebox/issues']]}
 ];
